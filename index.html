@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="notranslate" translate="no"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#0b1a12">
+<title>Tini Golf – Tiny golf for your desk</title>
+<meta name="description" content="Handmade oak mini golf courses for the desk. A gift people actually use. Coming soon. Free golf scorecard included.">
+<link rel="canonical" href="https://tini-golf.com/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tini Golf">
+<meta property="og:title" content="Tini Golf – Tiny golf for your desk">
+<meta property="og:description" content="Handmade oak mini golf courses for the desk. Coming soon.">
+<meta property="og:url" content="https://tini-golf.com/">
+<meta property="og:image" content="https://tini-golf.com/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#d6b56d;--ink:#f4efe3;--muted:#cfc9b8;--line:rgba(214,181,109,.35);--glass:rgba(255,255,255,.045);--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#0b1a12 radial-gradient(1200px 600px at 50% -10%,#1d4a2d 0,#0b1a12 70%) no-repeat;min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:calc(28px + env(safe-area-inset-top)) 0 4px}
+.logo{width:min(260px,62vw);margin:0 auto;filter:drop-shadow(0 10px 24px rgba(0,0,0,.45))}
+.pill{display:inline-block;font:600 11px Inter;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:rgba(0,0,0,.2)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:36px 0 24px}
+h1{font:600 clamp(34px,6vw,58px)/1.08 var(--serif);margin:18px 0 16px;color:#fff;letter-spacing:.01em}
+.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:34em;margin:0 0 26px}
+.btn{display:inline-block;font:600 13px Inter;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:#1a1408;background:linear-gradient(#ecd397,#bd964c);padding:16px 26px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.4);transition:transform .12s}
+.btn:active{transform:scale(.97)}.btn:disabled{opacity:.5}
+.frame{border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.5);background:#10281a}
+.hero .frame{max-width:460px;margin-left:auto}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 0}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:26px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card h3{font:600 22px var(--serif);margin:0 0 8px;color:#fff}
+.card p{margin:0;color:var(--muted)}
+.num{display:block;font:600 12px Inter;letter-spacing:.28em;color:var(--gold);margin-bottom:12px}
+.wide{padding:10px 0 30px}
+.wide .frame{width:100%;aspect-ratio:16/9}
+.wide img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.center{text-align:center;max-width:720px;margin:26px auto;padding:34px 24px}
+.center h2{font:600 clamp(26px,4.4vw,36px)/1.15 var(--serif);margin:0 0 10px;color:#fff}
+.center p{color:var(--muted);margin:0 auto 20px;max-width:32em}
+form{display:flex;gap:10px;max-width:480px;margin:0 auto}
+input[type=email]{flex:1;min-width:0;font:500 16px Inter;color:var(--ink);padding:15px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.3);outline:0}
+input[type=email]:focus{border-color:var(--gold)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.note{font-size:13px;color:#a9a392;margin:14px auto 0;max-width:34em}
+#msg{min-height:1.5em;margin-top:12px;font-weight:500;color:var(--gold)}
+#msg.err{color:#ff9b8a}
+footer{text-align:center;padding:30px 20px calc(40px + env(safe-area-inset-bottom));color:#a9a392;font-size:14px}
+footer a{color:var(--gold)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.wide .frame{aspect-ratio:4/3}.hero{grid-template-columns:1fr;gap:28px;text-align:center;padding-top:24px}.hero .frame{margin:0 auto}.lead{margin-left:auto;margin-right:auto}.features{grid-template-columns:1fr}form{flex-direction:column}}
+</style></head>
+<body>
+<header><img class="logo" src="logo.webp" width="300" height="253" alt="Tini Golf"></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="rv">
+      <span class="pill" data-t="badge">Coming soon</span>
+      <h1 data-t="h1">Tiny golf for your desk</h1>
+      <p class="lead" data-t="sub">Handmade oak mini golf courses for the desk. A gift people actually use.</p>
+      <a class="btn" href="#notify" data-t="nBtn">Notify me</a>
+    </div>
+    <figure class="frame rv" style="margin:0"><img src="desk.jpg" width="864" height="1152" data-alt="alt" alt="Tini Golf oak course holding a phone on an office desk" fetchpriority="high"></figure>
+  </section>
+
+  <section class="features">
+    <div class="card rv"><span class="num">01</span><h3 data-t="f1t">Handmade from oak</h3><p data-t="f1d">Each course is carved and finished by hand.</p></div>
+    <div class="card rv"><span class="num">02</span><h3 data-t="f2t">A gift for the office</h3><p data-t="f2d">A phone stand and a tiny game in one. Perfect for colleagues and clients.</p></div>
+    <div class="card rv"><span class="num">03</span><h3 data-t="f3t">Events and rentals</h3><p data-t="f3d">Rent sets of courses for team events and parties.</p></div>
+  </section>
+
+  <section class="wide"><figure class="frame rv" style="margin:0"><img src="office.jpg" width="1151" height="864" loading="lazy" data-alt="alt" alt="Tini Golf oak course holding a phone on an office desk"></figure></section>
+
+  <section id="notify" class="card center rv">
+    <h2 data-t="nTitle">Be the first to know</h2>
+    <p data-t="nText">Leave your email and we will tell you when we open.</p>
+    <form id="f" novalidate>
+      <input type="email" id="em" name="email" autocomplete="email" inputmode="email" required data-ph="nPh" placeholder="Your email" aria-label="Email">
+      <input type="text" id="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" id="sb" type="submit" data-t="nBtn">Notify me</button>
+    </form>
+    <div id="msg" role="status" aria-live="polite"></div>
+    <p class="note" data-t="nNote">We only use your email to tell you about the opening. Write to us and we will delete it.</p>
+  </section>
+
+  <section class="card center rv">
+    <h2 data-t="sTitle">Playing golf today?</h2>
+    <p data-t="sText">Count your strokes on any course. No sign-up, no app to install.</p>
+    <a class="btn" id="play" href="https://play.tini-golf.com/" data-t="sBtn">Free golf scorecard</a>
+  </section>
+</main>
+<footer>© <span id="yr"></span> Tini Golf · <a id="ct" href="mailto:tinigolfinfo@gmail.com" data-t="contact">Contact</a></footer>
+
+<script>
+// Address of your Apps Script (it stores the e-mail list in your Google Sheet, tab "Subscribers")
+var API_URL = 'https://script.google.com/macros/s/AKfycbw49NxBOFxg3fo6GY_4wF56is873Uvyy_4-VGcbJmKgGQC6P_r_3sPW3P4Oh9ANWPSQ/exec';
+var T = {
+  en: { badge: "Coming soon", h1: "Tiny golf for your desk", sub: "Handmade oak mini golf courses for the desk. A gift people actually use.", f1t: "Handmade from oak", f1d: "Each course is carved and finished by hand.", f2t: "A gift for the office", f2d: "A phone stand and a tiny game in one. Perfect for colleagues and clients.", f3t: "Events and rentals", f3d: "Rent sets of courses for team events and parties.", nTitle: "Be the first to know", nText: "Leave your email and we will tell you when we open.", nPh: "Your email", nBtn: "Notify me", nNote: "We only use your email to tell you about the opening. Write to us and we will delete it.", nOk: "Thank you! We will let you know.", nBad: "Please enter a valid email address.", nErr: "Something went wrong. Please try again.", sTitle: "Playing golf today?", sText: "Count your strokes on any course. No sign-up, no app to install.", sBtn: "Free golf scorecard", contact: "Contact", alt: "Tini Golf oak course holding a phone on an office desk" },
+  sv: { badge: "Kommer snart", h1: "Minigolf för skrivbordet", sub: "Handgjorda minigolfbanor i ek för skrivbordet. En present som faktiskt används.", f1t: "Handgjort i ek", f1d: "Varje bana är skuren och slipad för hand.", f2t: "En present till kontoret", f2d: "Telefonställ och ett litet spel i ett. Perfekt till kollegor och kunder.", f3t: "Event och uthyrning", f3d: "Hyr banset till teamevent och fester.", nTitle: "Bli först att veta", nText: "Lämna din e-postadress så berättar vi när vi öppnar.", nPh: "Din e-postadress", nBtn: "Meddela mig", nNote: "Vi använder bara din e-post för att berätta om öppningen. Skriv till oss så raderar vi den.", nOk: "Tack! Vi hör av oss.", nBad: "Ange en giltig e-postadress.", nErr: "Något gick fel. Försök igen.", sTitle: "Spelar du golf idag?", sText: "Räkna dina slag på vilken bana som helst. Ingen registrering, ingen app att installera.", sBtn: "Gratis scorekort för golf", contact: "Kontakt", alt: "Tini Golf ekbana som håller en telefon på ett skrivbord" },
+  uk: { badge: "Скоро відкриття", h1: "Міні-гольф для вашого столу", sub: "Настільні доріжки для гольфу з дуба ручної роботи. Подарунок, яким справді користуються.", f1t: "Ручна робота з дуба", f1d: "Кожну доріжку вирізано і оброблено вручну.", f2t: "Подарунок для офісу", f2d: "Підставка для телефона і маленька гра в одному. Ідеально для колег і клієнтів.", f3t: "Заходи та оренда", f3d: "Орендуйте набори доріжок для командних заходів і свят.", nTitle: "Дізнайтесь першими", nText: "Залиште пошту, і ми повідомимо, коли відкриємось.", nPh: "Ваша пошта", nBtn: "Повідомте мене", nNote: "Ми використовуємо вашу пошту лише для повідомлення про відкриття. Напишіть нам, і ми її видалимо.", nOk: "Дякуємо! Ми повідомимо вас.", nBad: "Введіть дійсну адресу пошти.", nErr: "Щось пішло не так. Спробуйте ще раз.", sTitle: "Граєте в гольф сьогодні?", sText: "Рахуйте удари на будь-якому полі. Без реєстрації, без встановлення застосунку.", sBtn: "Безкоштовний scorecard для гольфу", contact: "Контакти", alt: "Доріжка Tini Golf з дуба тримає телефон на офісному столі" },
+  ru: { badge: "Скоро открытие", h1: "Мини-гольф для вашего стола", sub: "Настольные дорожки для гольфа из дуба ручной работы. Подарок, которым действительно пользуются.", f1t: "Ручная работа из дуба", f1d: "Каждая дорожка вырезана и обработана вручную.", f2t: "Подарок для офиса", f2d: "Подставка для телефона и маленькая игра в одном. Идеально для коллег и клиентов.", f3t: "Мероприятия и аренда", f3d: "Арендуйте наборы дорожек для корпоративов и праздников.", nTitle: "Узнайте первыми", nText: "Оставьте почту, и мы сообщим, когда откроемся.", nPh: "Ваша почта", nBtn: "Сообщите мне", nNote: "Мы используем вашу почту только чтобы сообщить об открытии. Напишите нам, и мы её удалим.", nOk: "Спасибо! Мы сообщим вам.", nBad: "Введите действительный адрес почты.", nErr: "Что-то пошло не так. Попробуйте ещё раз.", sTitle: "Играете в гольф сегодня?", sText: "Считайте удары на любом поле. Без регистрации и установки приложения.", sBtn: "Бесплатный scorecard для гольфа", contact: "Контакты", alt: "Дорожка Tini Golf из дуба держит телефон на офисном столе" },
+  de: { badge: "Demnächst", h1: "Minigolf für den Schreibtisch", sub: "Handgefertigte Minigolfbahnen aus Eiche für den Schreibtisch. Ein Geschenk, das wirklich benutzt wird.", f1t: "Handgefertigt aus Eiche", f1d: "Jede Bahn wird von Hand gefräst und veredelt.", f2t: "Ein Geschenk fürs Büro", f2d: "Handyständer und kleines Spiel in einem. Perfekt für Kollegen und Kunden.", f3t: "Events und Verleih", f3d: "Miete Bahnsets für Teamevents und Feiern.", nTitle: "Als Erste informiert", nText: "Hinterlasse deine E-Mail-Adresse, und wir melden uns zur Eröffnung.", nPh: "Deine E-Mail-Adresse", nBtn: "Benachrichtige mich", nNote: "Wir verwenden deine E-Mail nur, um dich über die Eröffnung zu informieren. Schreib uns, und wir löschen sie.", nOk: "Danke! Wir melden uns.", nBad: "Bitte gib eine gültige E-Mail-Adresse ein.", nErr: "Etwas ist schiefgelaufen. Bitte versuche es erneut.", sTitle: "Heute Golf spielen?", sText: "Zähle deine Schläge auf jedem Platz. Ohne Anmeldung, ohne App-Installation.", sBtn: "Kostenlose Golf-Scorekarte", contact: "Kontakt", alt: "Tini-Golf-Bahn aus Eiche hält ein Handy auf einem Bürotisch" },
+  da: { badge: "Kommer snart", h1: "Minigolf til skrivebordet", sub: "Håndlavede minigolfbaner i eg til skrivebordet. En gave, der rent faktisk bliver brugt.", f1t: "Håndlavet i eg", f1d: "Hver bane er skåret og finpudset i hånden.", f2t: "En gave til kontoret", f2d: "Telefonholder og et lille spil i ét. Perfekt til kolleger og kunder.", f3t: "Events og udlejning", f3d: "Lej banesæt til teamevents og fester.", nTitle: "Vær den første, der får det at vide", nText: "Skriv din e-mail, så fortæller vi dig, når vi åbner.", nPh: "Din e-mail", nBtn: "Giv mig besked", nNote: "Vi bruger kun din e-mail til at fortælle om åbningen. Skriv til os, så sletter vi den.", nOk: "Tak! Vi vender tilbage.", nBad: "Indtast en gyldig e-mailadresse.", nErr: "Noget gik galt. Prøv igen.", sTitle: "Spiller du golf i dag?", sText: "Tæl dine slag på enhver bane. Ingen tilmelding, ingen app at installere.", sBtn: "Gratis golf-scorekort", contact: "Kontakt", alt: "Tini Golf egebane med telefon på et kontorsbord" },
+  no: { badge: "Kommer snart", h1: "Minigolf til skrivebordet", sub: "Håndlagde minigolfbaner i eik til skrivebordet. En gave som faktisk blir brukt.", f1t: "Håndlaget i eik", f1d: "Hver bane er skåret og slipt for hånd.", f2t: "En gave til kontoret", f2d: "Telefonstativ og et lite spill i ett. Perfekt til kolleger og kunder.", f3t: "Arrangementer og utleie", f3d: "Lei banesett til teamarrangementer og fester.", nTitle: "Bli den første som får vite det", nText: "Legg igjen e-postadressen din, så forteller vi deg når vi åpner.", nPh: "Din e-postadresse", nBtn: "Varsle meg", nNote: "Vi bruker bare e-posten din til å fortelle om åpningen. Skriv til oss, så sletter vi den.", nOk: "Takk! Vi tar kontakt.", nBad: "Skriv inn en gyldig e-postadresse.", nErr: "Noe gikk galt. Prøv igjen.", sTitle: "Spiller du golf i dag?", sText: "Tell slagene dine på hvilken som helst bane. Ingen registrering, ingen app å installere.", sBtn: "Gratis golf-scorekort", contact: "Kontakt", alt: "Tini Golf eikebane med telefon på et kontorbord" }
+};
+(function () {
+  var forced = '';
+  function detect() {
+    try { var f = new URLSearchParams(location.search).get('lang'); if (f) { f = f.toLowerCase(); if (f === 'nb' || f === 'nn') f = 'no'; if (T[f]) { forced = f; return f; } } } catch (e) {}
+    var L = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < L.length; i++) { var c = String(L[i]).toLowerCase().split('-')[0]; if (c === 'nb' || c === 'nn') c = 'no'; if (T[c]) return c; }
+    return 'en';
+  }
+  var LANG = detect(), D = T[LANG], E = T.en;
+  var tx = function (k) { return D[k] || E[k] || ''; };
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = tx(el.getAttribute('data-t')); });
+  document.querySelectorAll('[data-ph]').forEach(function (el) { el.placeholder = tx(el.getAttribute('data-ph')); el.setAttribute('aria-label', tx(el.getAttribute('data-ph'))); });
+  document.querySelectorAll('[data-alt]').forEach(function (el) { el.alt = tx(el.getAttribute('data-alt')); });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  if (forced) document.getElementById('play').href += '?lang=' + forced;
+
+  var f = document.getElementById('f'), em = document.getElementById('em'), hp = document.getElementById('hp'), sb = document.getElementById('sb'), msg = document.getElementById('msg');
+  function say(k, bad) { msg.textContent = k ? tx(k) : ''; msg.className = bad ? 'err' : ''; }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault(); say('');
+    var v = em.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { say('nBad', true); em.focus(); return; }
+    sb.disabled = true;
+    fetch(API_URL + '?' + new URLSearchParams({ a: 'subscribe', email: v, lang: LANG, hp: hp.value }))
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.ok) { f.hidden = true; say('nOk'); } else { say(j && j.error === 'email' ? 'nBad' : 'nErr', true); sb.disabled = false; } })
+      .catch(function () { say('nErr', true); sb.disabled = false; });
+  });
+
+  var els = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: 0.12 });
+    els.forEach(function (el) { io.observe(el); });
+  } else els.forEach(function (el) { el.classList.add('in'); });
+})();
+</script>
+</body></html>
